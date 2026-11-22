@@ -3,7 +3,6 @@ title: "Understanding Code Is Not the Same as Writing Code"
 date: "2026-11-23"
 summary: "Why following a tutorial feels like learning, why a blank editor feels so different, and how to close the gap."
 tags: ["programming", "learning"]
-draft: true
 ---
 
 You follow a tutorial from start to finish. Every line makes sense. You nod along, the app works, and you feel like you're getting somewhere.
